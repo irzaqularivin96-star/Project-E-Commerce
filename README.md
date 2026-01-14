@@ -94,7 +94,7 @@ Future improvements may include:
 ## Dashboard
 <img width="888" height="501" alt="Dashboard" src="https://github.com/user-attachments/assets/da463ccb-a455-461e-9cef-8185b3eee249" />
 
-## AUTHOR: Irzaqul Arivin
+## Author: Irzaqul Arivin
 
 
 
